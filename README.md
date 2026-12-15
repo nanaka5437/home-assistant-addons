@@ -1,6 +1,6 @@
-# Nanamitm Home Assistant Add-ons
+# Nanaka5437 Home Assistant Add-ons
 
-General-purpose Home Assistant add-ons maintained by nanamitm.
+General-purpose Home Assistant add-ons maintained by nanaka5437.
 
 ## Add-ons
 
@@ -16,5 +16,5 @@ General-purpose Home Assistant add-ons maintained by nanamitm.
 Add this repository to the Home Assistant add-on store:
 
 ```text
-https://github.com/nanamitm/home-assistant-addons
+https://github.com/nanaka5437/home-assistant-addons
 ```
